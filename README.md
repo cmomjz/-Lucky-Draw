@@ -14,4 +14,4 @@
 
 运行py文件
 
-上传的名单的默认格式为EXCEL 姓名|部门 即可
+上传的名单的默认格式为EXCEL Name| Department 即可
